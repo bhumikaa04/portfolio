@@ -50,6 +50,14 @@ const projects: Project[] = [
     github: "https://github.com/bhumikaa04/CodeCollab",
     demo: "https://codecollab-live.vercel.app"
   },
+  {
+    id: 4,
+    name: "CineVault",
+    img: "/images/proj6.png",
+    features: "A basic project made up of HTML, CSS, JavaScript where we fetch the movies from an api and show their details.",
+    github: "https://github.com/bhumikaa04/CineVault-",
+    demo: "https://codecollab-live.vercel.app"
+  },
 ];
 
 const Projects = () => {
