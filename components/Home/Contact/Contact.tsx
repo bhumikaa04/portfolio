@@ -48,7 +48,7 @@ const ContactForm = () => {
       let result;
       try {
         result = await res.json()
-      } catch (jsonError: unknown) { // Fixed: Added type annotation
+      } catch (err) {
         throw new Error('Invalid JSON response from server')
       }
       

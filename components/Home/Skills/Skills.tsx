@@ -49,7 +49,7 @@ const Skills = () => {
         My <span className='text-cyan-300'>Skills</span>
       </h1>
       <div className="flex flex-wrap justify-center gap-6 mt-16">
-        {skills.map((skill, index) => { // Fixed: Replaced 'i' with 'index'
+        {skills.map((skill) => {
             return (
               <Tilt key={skill.name} scale={1.5} transitionSpeed={400}>
                 <div data-aos='flip-right' data-aos-anchor-placement='top-center' className='bg-[#14134145] text-center w-40 h-48 rounded-3xl flex flex-col items-center justify-center shadow-lg transition hover:scale-105'>
