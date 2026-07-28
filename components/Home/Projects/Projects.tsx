@@ -21,11 +21,11 @@ const projects: Project[] = [
     qrCodeImg: "/images/qr_connect.png", // Add your QR image path here
     features: "Built an AI-powered WhatsApp assistant using Twilio & Gemini API to handle automated customer support, inventory inquiries, and business logic.",
     github: "https://github.com/bhumikaa04/AI-Whatsapp-Assistant",
-    demo: "https://github.com/bhumikaa04/AI-Whatsapp-Assistant",
+    demo: "https://ai-whatsapp-assistant-one.vercel.app/",
     aboutInstructions: [
       "📱 HOW TO CONNECT:",
       "1. Scan the Twilio Sandbox QR code below on your mobile device, or manually send a WhatsApp message to: +1 415 523 8886.",
-      "2. Send the message code: `join father-require` to officially join the testing sandbox session.",
+      "2. Send the message code: `join square-tool` to officially join the testing sandbox session.",
       "3. Once connected, start chatting with the bot!",
       "",
       "🏪 LIVE DEMO BUSINESS PROFILE:",
