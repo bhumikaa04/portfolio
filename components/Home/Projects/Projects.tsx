@@ -40,15 +40,15 @@ const projects: Project[] = [
     img: "/images/proj2.png",
     features: "A distraction-free learning platform to share and store course materials efficiently.",
     github: "https://github.com/bhumikaa04/CoursePulse",
-    demo: "https://coursepulse-demo.vercel.app"
+    demo: "https://github.com/bhumikaa04/CoursePulse"
   },
   {
     id: 3,
     name: "Dynamic Route Finder",
     img: "/images/proj5.png",
     features: "Java-based graph visualization application implementing Dijkstra’s, A*, BFS, and DFS algorithms for shortest-path computation",
-    github: "https://github.com/bhumikaa04/CodeCollab",
-    demo: "https://codecollab-live.vercel.app"
+    github: "https://github.com/bhumikaa04/Dynamic-Route-Finder",
+    demo: "https://github.com/bhumikaa04/Dynamic-Route-Finder"
   },
   {
     id: 4,
@@ -56,7 +56,7 @@ const projects: Project[] = [
     img: "/images/proj6.png",
     features: "A basic project made up of HTML, CSS, JavaScript where we fetch the movies from an api and show their details.",
     github: "https://github.com/bhumikaa04/CineVault-",
-    demo: "https://codecollab-live.vercel.app"
+    demo: "https://github.com/bhumikaa04/CineVault-"
   },
 ];
 
