@@ -69,7 +69,7 @@ const Nav = ({openNav}: Props) => {
             {/* buttons */}
             <div className="flex items-center space-x-4">
                 <a
-                  href='\resume\Bhumika_Chaudhary (2).pdf'
+                  href='\resume\Bhumika-Chaudhary.pdf'
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-3.5 text-sm cursor-pointer rounded-lg bg-blue-800 hover:bg-blue-900 transition-all duration-300 text-white flex items-center space-x-2"
