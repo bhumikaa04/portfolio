@@ -48,7 +48,7 @@ const ContactForm = () => {
       let result;
       try {
         result = await res.json()
-      } catch (err) {
+      } catch{
         throw new Error('Invalid JSON response from server')
       }
       
