@@ -42,14 +42,14 @@ const projects: Project[] = [
     github: "https://github.com/bhumikaa04/CoursePulse",
     demo: "https://coursepulse-demo.vercel.app"
   },
-  // {
-  //   id: 3,
-  //   name: "Dynamic Route Finder",
-  //   img: "/images/proj3.png",
-  //   features: "",
-  //   github: "https://github.com/bhumikaa04/CodeCollab",
-  //   demo: "https://codecollab-live.vercel.app"
-  // },
+  {
+    id: 3,
+    name: "Dynamic Route Finder",
+    img: "/images/proj5.png",
+    features: "Java-based graph visualization application implementing Dijkstra’s, A*, BFS, and DFS algorithms for shortest-path computation",
+    github: "https://github.com/bhumikaa04/CodeCollab",
+    demo: "https://codecollab-live.vercel.app"
+  },
 ];
 
 const Projects = () => {
